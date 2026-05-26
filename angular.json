@@ -158,6 +158,7 @@
     }
   },
   "cli": {
+    "analytics": "7d807f02-d5c6-4cb2-bcd8-6cbb211dcbfc",
     "defaultCollection": "@ionic/angular-toolkit"
   },
   "schematics": {
